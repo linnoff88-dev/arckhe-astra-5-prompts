@@ -1,25 +1,28 @@
-[![arckhe-astra-5-prompts — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra-5-prompts/)
-
 # arckhe-astra-5-prompts — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-astra-5-prompts](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astra-5-prompts/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-astra-5-prompts/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-astra-5-prompts/](https://linnoff88-dev.github.io/arckhe-astra-5-prompts/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `assets/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
+- `FALHAS.md`
+- `assets`
+- `curso.html`
+- `en`
+- `es`
+- `i18n`
+- `index.html`
+- `landing.html`
 
-## Navegação
+## Na mesma família (N12)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-astra-5-prompts/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-astra-5-prompts)
+Outros projetos do núcleo **N12** — 3D, visual e criativo:
+
+- [astra3d](https://linnoff88-dev.github.io/arckhe-astra3d/guia/)
+- [foto-muda-so-o-detalhe](https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/)
+- [astra63-lab](https://linnoff88-dev.github.io/arckhe-astra63-lab/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-astra-5-prompts](https://github.com/linnoff88-dev/arckhe-astra-5-prompts)
+ARCKHÉ AI · [arckhe-astra-5-prompts](https://github.com/linnoff88-dev/arckhe-astra-5-prompts)
